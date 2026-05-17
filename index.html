@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@200..1000&display=swap" rel="stylesheet">
+    <title>Invasão na Overwatch</title>
+</head>
+<body>
+<main>
+
+<!-- INÍCIO -->
+<div class="passo ativo" id="passo-0">
+    <img src="Gibraltar_04.webp" alt="">
+    <p>
+        A base da Overwatch em Gibraltar está em colapso. Alarmes soam, telas piscam em vermelho.
+        Algo ou alguém invadiu o sistema central. Você é um agente novato e precisa decidir rápido.
+    </p>
+
+    <button class="btn-proximo" data-proximo="1">Tentar sair da base</button>
+    <button class="btn-proximo" data-proximo="2">Aceitar a missão e seguir ordens</button>
+</div>
+
+<!-- FUGA -->
+<div class="passo" id="passo-1">
+    <p>
+        <img src="observatorio fechado.jpg" alt="nao adianta correr">
+        Você corre até a saída, mas ela está bloqueada. A base entrou em modo de lockdown.
+        Uma mensagem aparece no painel: “Intruso detectado”.
+        No rádio, duas vozes surgem:
+        Tracer: “Ei, não é hora de fugir!”
+        Reaper: “Eles já estão mortos… venha comigo.”
+    </p>
+
+    <button class="btn-proximo" data-proximo="3">Seguir Tracer</button>
+    <button class="btn-proximo" data-proximo="4">Seguir Reaper</button>
+</div>
+
+<!-- AJUDA -->
+<div class="passo" id="passo-2">
+    <img src="overwatch-equipe.jpg" alt="">
+    <p>
+        Você entra em combate imediato. Ômnicos invadem o hangar.
+        Winston te entrega um comunicador: “Escolha seu caminho, recruta.”
+    </p>
+
+    <button class="btn-proximo" data-proximo="5">Defender o hangar com Winston</button>
+    <button class="btn-proximo" data-proximo="6">Ir direto ao núcleo da IA</button>
+</div>
+
+<!-- TRACER -->
+<div class="passo" id="passo-3">
+    <p>
+        Tracer te leva por corredores em alta velocidade.
+        Ela diz que alguém dentro da Overwatch sabotou tudo.
+        Vocês encontram uma encruzilhada:
+    </p>
+
+    <button class="btn-proximo" data-proximo="7">Sala de vigilância</button>
+    <button class="btn-proximo" data-proximo="8">Acesso ao núcleo principal</button>
+</div>
+
+<!-- REAPER -->
+<div class="passo" id="passo-4">
+    <p>
+        Reaper desaparece nas sombras e te deixa sozinho.
+        Você encontra uma gravação secreta da Overwatch… algo foi escondido de todos.
+    </p>
+
+    <button class="btn-proximo" data-proximo="9">Assistir a gravação</button>
+    <button class="btn-proximo" data-proximo="7">Ir para a sala de vigilância</button>
+</div>
+
+<!-- DEFESA -->
+<div class="passo" id="passo-5">
+    <p>
+        A batalha é intensa. Winston ativa o sistema de defesa automática.
+        Ele te dá uma escolha importante:
+    </p>
+
+    <button class="btn-proximo" data-proximo="8">Usar o sistema para abrir caminho ao núcleo</button>
+    <button class="btn-proximo" data-proximo="9">Investigar o sabotador interno</button>
+</div>
+
+<!-- NÚCLEO -->
+<div class="passo" id="passo-6">
+    <p>
+        O núcleo da IA está instável. Um agente desconhecido aparece e bloqueia sua passagem.
+        Ele parece saber quem você é.
+    </p>
+
+    <button class="btn-proximo" data-proximo="10">Lutar contra o agente</button>
+    <button class="btn-proximo" data-proximo="7">Recuar e buscar informações</button>
+</div>
+
+<!-- VIGILÂNCIA -->
+<div class="passo" id="passo-7">
+    <p>
+        Na sala de vigilância, você descobre a verdade:
+        alguém da própria Overwatch iniciou a invasão.
+        O sistema ainda pode ser salvo, mas o tempo está acabando.
+    </p>
+
+    <button class="btn-proximo" data-proximo="8">Ir ao núcleo imediatamente</button>
+    <button class="btn-proximo" data-proximo="9">Expor o traidor primeiro</button>
+</div>
+
+<!-- FINAL BOM -->
+<div class="passo" id="passo-8">
+    <p>
+        <img src="winston feliz.jpg" alt="parabéns!">
+        Você chega ao núcleo e consegue estabilizar o sistema.
+        A invasão é interrompida e a base é salva.
+        Winston reconhece sua coragem. Você virou um agente oficial.
+        FIM BOM.
+    </p>
+</div>
+
+<!-- FINAL NEUTRO -->
+<div class="passo" id="passo-9">
+    <p>
+        <img src="nem tudo esta perdido.jpg" alt="ainda n acabou">
+        Você descobre a verdade sobre o traidor, mas é tarde demais.
+        A base entra em colapso parcial. A missão é apenas parcialmente concluída.
+        FIM NEUTRO.
+    </p>
+</div>
+
+<!-- FINAL RUIM -->
+<div class="passo" id="passo-10">
+    <p>
+       <img src="overwatchn perde.jpg" alt="o heroi cai">
+        Você enfrenta o agente misterioso, mas ele era mais forte.
+        O núcleo é destruído enquanto você cai derrotado.
+        A Overwatch é perdida.
+        FIM RUIM.
+    </p>
+</div>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
